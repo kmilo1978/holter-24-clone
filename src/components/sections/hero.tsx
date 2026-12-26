@@ -86,10 +86,11 @@ const HeroSection = () => {
               <div className="relative h-[400px] w-full md:h-[550px]">
                 {/* Image Placeholder using high priority asset */}
                 <Image
-                  src="/Dr.-Willmer-Obregón.jpg"
+                  src="/dr-willmer-obregon-portada.jpg"
                   alt="Dr. Willmer Obregón - Médico internista especializado en estudios cardiovasculares Holter 24 horas en Medellín, Colombia"
                   fill
-                  className="object-cover"
+                  className="object-cover object-top"
+                  unoptimized
                   priority
                   sizes="(max-width: 768px) 100vw, 50vw"
                 />
